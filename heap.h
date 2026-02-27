@@ -1,6 +1,6 @@
 // heap.h
 // Binary heap tree header file for CS 24 lab
-// Diba Mirza
+// Nguyen Nguyen
 
 #ifndef HEAP_H
 #define HEAP_H
@@ -20,6 +20,8 @@ class Heap{
 
  private:
     std::vector<int> vdata; //store the binary heap tree as a dynamic array
+    void bubbleUp(int index);   // helper function to restore heap property upward
+    void bubbleDown(int index); // helper function to restore heap property downward
 };
 
 #endif
